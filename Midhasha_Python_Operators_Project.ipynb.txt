@@ -1,0 +1,1559 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "source": [
+        "#SECTION 1\n",
+        "#Question 1\n",
+        "\n",
+        "a = 20\n",
+        "b = 5\n",
+        "\n",
+        "addition = a + b\n",
+        "subtraction = a - b\n",
+        "multiplication = a * b\n",
+        "division = a / b\n",
+        "\n",
+        "print(\"Addition:\", addition)\n",
+        "print(\"Subtraction:\", subtraction)\n",
+        "print(\"Multiplication:\", multiplication)\n",
+        "print(\"Division:\", division)"
+      ],
+      "metadata": {
+        "id": "NKP-6Q4vd7iQ",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "7db96fdd-ae37-40a0-977a-8fb3e319dd60"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Addition: 25\n",
+            "Subtraction: 15\n",
+            "Multiplication: 100\n",
+            "Division: 4.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 2: MODULUS OPERATOR\n",
+        "\n",
+        "a = 45\n",
+        "b = 6\n",
+        "\n",
+        "remainder = a % b\n",
+        "\n",
+        "print(\"Remainder:\", remainder)"
+      ],
+      "metadata": {
+        "id": "VcusLVQzd8GI",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "17521a17-d5cf-45e1-836e-e1fbae013c28"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Remainder: 3\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "# QUESTION 3: QUOTIENT AND REMAINDER\n",
+        "\n",
+        "a = 125\n",
+        "b = 7\n",
+        "\n",
+        "quotient = a // b\n",
+        "remainder = a % b\n",
+        "\n",
+        "print(\"Quotient:\", quotient)\n",
+        "print(\"Remainder:\", remainder)"
+      ],
+      "metadata": {
+        "id": "S4C0DV4wd8lX",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "fc4ec79b-5aae-44b2-9264-f831916e7fc3"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Quotient: 17\n",
+            "Remainder: 6\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 4: EXPONENTIATION\n",
+        "\n",
+        "a = int(input(\"Enter a number: \"))\n",
+        "\n",
+        "result = a ** 2\n",
+        "\n",
+        "print(\"Power:\", result)"
+      ],
+      "metadata": {
+        "id": "ay1GKIpld9dU",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "d67cd2f9-57cb-461d-8901-ed1208c862d8"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number: 3\n",
+            "Power: 9\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 5: CUBE OF A NUMBER\n",
+        "\n",
+        "a = int(input(\"Enter a number: \"))\n",
+        "\n",
+        "result = a ** 3\n",
+        "\n",
+        "print(\"Cube:\", result)"
+      ],
+      "metadata": {
+        "id": "NeDWwEMgd94Y",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "2f4843e7-7aa6-4097-af9d-4a5e467dcd11"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number: 7\n",
+            "Cube: 343\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 6: AREA OF A RECTANGLE\n",
+        "\n",
+        "length = float(input(\"Enter the length: \"))\n",
+        "width = float(input(\"Enter the width: \"))\n",
+        "\n",
+        "area = length * width\n",
+        "\n",
+        "print(\"Area of rectangle:\", area)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "KRRtkbSOiRo5",
+        "outputId": "2c1c1538-c2e8-4761-a06a-b998cf7d2793"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the length: 10\n",
+            "Enter the width: 5\n",
+            "Area of rectangle: 50.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 7: AREA OF A CIRCLE\n",
+        "\n",
+        "import math\n",
+        "\n",
+        "radius = float(input(\"Enter the radius: \"))\n",
+        "\n",
+        "area = math.pi * radius ** 2\n",
+        "\n",
+        "print(\"Area of circle:\", area)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "TF4OpmAViq4z",
+        "outputId": "0bfd2396-7413-4bce-b6fc-82e40cbeffca"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the radius: 3\n",
+            "Area of circle: 28.274333882308138\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 8: SIMPLE INTEREST\n",
+        "\n",
+        "P = float(input(\"Enter the principal amount: \"))\n",
+        "R = float(input(\"Enter the rate of interest: \"))\n",
+        "T = float(input(\"Enter the time period: \"))\n",
+        "\n",
+        "SI = (P * R * T) / 100\n",
+        "\n",
+        "print(\"Simple Interest:\", SI)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ItxUchXskhHn",
+        "outputId": "9b66e1b1-24e8-4a9b-b2f3-60d55ce990ec"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the principal amount: 1000\n",
+            "Enter the rate of interest: 5\n",
+            "Enter the time period: 2\n",
+            "Simple Interest: 100.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 9: CELSIUS TO FAHRENHEIT\n",
+        "\n",
+        "celsius = float(input(\"Enter temperature in Celsius: \"))\n",
+        "\n",
+        "fahrenheit = (celsius * 9/5) + 32\n",
+        "\n",
+        "print(\"Temperature in Fahrenheit:\", fahrenheit)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Z8_bEIwSkpz2",
+        "outputId": "ec1a4d34-7b92-4205-ac33-8835c67e462d"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter temperature in Celsius: 100\n",
+            "Temperature in Fahrenheit: 212.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 10: AVERAGE OF FIVE NUMBERS\n",
+        "\n",
+        "a = float(input(\"Enter a: \"))\n",
+        "b = float(input(\"Enter b: \"))\n",
+        "c = float(input(\"Enter c: \"))\n",
+        "d = float(input(\"Enter d: \"))\n",
+        "e = float(input(\"Enter e: \"))\n",
+        "\n",
+        "average = (a + b + c + d + e) / 5\n",
+        "\n",
+        "print(\"Average = \", average)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "GncD2Nj7lEcf",
+        "outputId": "d8bd67d6-98cb-4153-81e1-8e82cc273c63"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a: 5\n",
+            "Enter b: 10\n",
+            "Enter c: 15\n",
+            "Enter d: 20\n",
+            "Enter e: 25\n",
+            "Average =  15.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 11: TOTAL BILL AMOUNT\n",
+        "item1 = float(input(\"Enter item 1 price: \"))\n",
+        "item2 = float(input(\"Enter item 2 price: \"))\n",
+        "item3 = float(input(\"Enter item 3 price: \"))\n",
+        "item4 = float(input(\"Enter item 4 price: \"))\n",
+        "item5 = float(input(\"Enter item 5 price: \"))\n",
+        "\n",
+        "total = item1 + item2 + item3 + item4 + item5\n",
+        "\n",
+        "print(\"Total bill amount:\", total)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "SVjovfezmDsg",
+        "outputId": "6b1d9602-534d-496d-9478-3ade3171d2e9"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter item 1 price: 50\n",
+            "Enter item 2 price: 150\n",
+            "Enter item 3 price: 350\n",
+            "Enter item 4 price: 100\n",
+            "Enter item 5 price: 250\n",
+            "Total bill amount: 900.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 12: FINAL PRICE AFTER DISCOUNT\n",
+        "\n",
+        "price = float(input(\"Enter the product price: \"))\n",
+        "\n",
+        "discount = (price * 15) / 100\n",
+        "\n",
+        "final_price = price - discount\n",
+        "\n",
+        "print(\"Discount amount:\", discount)\n",
+        "print(\"Final price:\", final_price)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ti9EwFfdnSN-",
+        "outputId": "e9d6fd3c-3d83-4235-a03c-9d914b7905c1"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the product price: 1000\n",
+            "Discount amount: 150.0\n",
+            "Final price: 850.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 13: TOTAL EMPLOYEE SALARY\n",
+        "\n",
+        "basic_salary = float(input(\"Enter basic salary: \"))\n",
+        "hra = float(input(\"Enter HRA: \"))\n",
+        "da = float(input(\"Enter DA: \"))\n",
+        "\n",
+        "total_salary = basic_salary + hra + da\n",
+        "\n",
+        "print(\"Total salary:\", total_salary)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "RqMN39FFnq-s",
+        "outputId": "18d7728a-bffd-4ffc-ae3b-1e11b614789b"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter basic salary: 30000\n",
+            "Enter HRA: 5000\n",
+            "Enter DA: 3000\n",
+            "Total salary: 38000.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 14: CONVERT DAYS INTO YEARS, WEEKS AND DAYS\n",
+        "\n",
+        "days = int(input(\"Enter the number of days: \"))\n",
+        "\n",
+        "years = days // 365\n",
+        "remaining_days = days % 365\n",
+        "\n",
+        "weeks = remaining_days // 7\n",
+        "remaining_days = remaining_days % 7\n",
+        "\n",
+        "print(\"Years:\", years)\n",
+        "print(\"Weeks:\", weeks)\n",
+        "print(\"Remaining days:\", remaining_days)"
+      ],
+      "metadata": {
+        "id": "KZYlypiboZaw",
+        "outputId": "97711848-9723-4d26-d6bc-54050cafadcf",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the number of days: 500\n",
+            "Years: 1\n",
+            "Weeks: 19\n",
+            "Remaining days: 2\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 15: TOTAL MARKS AND PERCENTAGE\n",
+        "\n",
+        "a = float(input(\"Enter mark 1: \"))\n",
+        "b = float(input(\"Enter mark 2: \"))\n",
+        "c = float(input(\"Enter mark 3: \"))\n",
+        "d = float(input(\"Enter mark 4: \"))\n",
+        "e = float(input(\"Enter mark 5: \"))\n",
+        "\n",
+        "total = a + b + c + d + e\n",
+        "percentage = (total / 500) * 100\n",
+        "\n",
+        "print(\"Total marks:\", total)\n",
+        "print(\"Percentage:\", percentage, \"%\")"
+      ],
+      "metadata": {
+        "id": "3VDFbjG3oyWN",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "008d66a3-6a5f-46ea-9c6d-787cd136ece4"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter mark 1: 95\n",
+            "Enter mark 2: 80\n",
+            "Enter mark 3: 79\n",
+            "Enter mark 4: 85\n",
+            "Enter mark 5: 99\n",
+            "Total marks: 438.0\n",
+            "Percentage: 87.6 %\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# SECTION 2: ASSIGNMENT OPERATORS\n",
+        "# QUESTION 16\n",
+        "\n",
+        "x = 20\n",
+        "x += 10\n",
+        "print(\"Updated value of x :\", x)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "POP7X9Jvp6VY",
+        "outputId": "359d4d8d-c313-4ba0-ee14-44e0db718e03"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Updated value of x : 30\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 17\n",
+        "\n",
+        "salary = 25000\n",
+        "salary += 5000\n",
+        "print(\"Updated salary:\", salary)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "br4n06XeqHL7",
+        "outputId": "b8180f59-f82c-4914-be76-79d507d20173"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Updated salary: 30000\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 18\n",
+        "\n",
+        "number = 100\n",
+        "number -= 25\n",
+        "print(\"Updated number:\", number)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "UFxF3gnsqQUH",
+        "outputId": "6bbe5be5-73e1-4a3a-fd86-b0555827db12"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Updated number: 75\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 19\n",
+        "\n",
+        "number = 12\n",
+        "number *= 5\n",
+        "print(\"Multiplication result:\", number)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "gnhNaoy3qbYi",
+        "outputId": "abbcee11-2473-4818-e571-e29399e4ccb8"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Multiplication result: 60\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 20\n",
+        "\n",
+        "number = 100\n",
+        "number /= 4\n",
+        "print(\"Division result:\", number)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "FJk0ZlUlqnhv",
+        "outputId": "99c1ed1b-c6f1-4fd6-fed9-f03b9262e7e7"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Division result: 25.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 21\n",
+        "\n",
+        "number = 125\n",
+        "number %= 10\n",
+        "print(\"Remainder:\", number)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "QiCIFp8Uqu0O",
+        "outputId": "118dbf3c-4697-4964-cb94-ca3adbb21252"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Remainder: 5\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 22\n",
+        "\n",
+        "number = 5\n",
+        "number **= 3\n",
+        "print(\"Power result:\", number)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "z0_9qz2Qq_R_",
+        "outputId": "bcbd1e63-1e5f-40a0-8466-38e91da07165"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Power result: 125\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 23\n",
+        "\n",
+        "number = 64\n",
+        "number //= 4\n",
+        "print(\"Floor division result:\", number)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "geOb8rrMrOFG",
+        "outputId": "c7ddac70-35e3-46a3-bdc9-5a0da7027781"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Floor division result: 16\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# SECTION 3: COMPARISON OPERATORS\n",
+        "# QUESTION 24: GREATER THAN\n",
+        "\n",
+        "a = float(input(\"Enter a: \"))\n",
+        "b = float(input(\"Enter b: \"))\n",
+        "\n",
+        "print(\"Is a greater than b?\", a > b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "2JZiOuZJr3uO",
+        "outputId": "4982a986-8fc1-4e5f-861b-8423d30202c1"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a: 40\n",
+            "Enter b: 5\n",
+            "Is a greater than b? True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 25: LESS THAN\n",
+        "\n",
+        "a = float(input(\"Enter a: \"))\n",
+        "b = float(input(\"Enter b: \"))\n",
+        "\n",
+        "print(\"Is a less than b?\", a < b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "jGOQhSZ-sNCj",
+        "outputId": "cfc086e1-1ca5-4dab-b604-34617f81ea10"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a: 10\n",
+            "Enter b: 40\n",
+            "Is a less than b? True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 26: EQUAL TO\n",
+        "\n",
+        "a = float(input(\"Enter a: \"))\n",
+        "b = float(input(\"Enter b: \"))\n",
+        "\n",
+        "print(\"Are the numbers equal?\", a == b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "5mkdfeH6saX0",
+        "outputId": "bacca8ef-749a-4e86-b35d-40296a62ee53"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a: 20\n",
+            "Enter b: 20.1\n",
+            "Are the numbers equal? False\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 27: NOT EQUAL TO\n",
+        "\n",
+        "a = float(input(\"Enter a: \"))\n",
+        "b = float(input(\"Enter b: \"))\n",
+        "print(\"Are the numbers not equal?\", a != b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "oWDTyrc1sy-a",
+        "outputId": "ea8194c8-1d6a-444d-cfd7-c1fe60759696"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a: 5\n",
+            "Enter b: 6\n",
+            "Are the numbers not equal? True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 28: GREATER THAN OR EQUAL TO\n",
+        "\n",
+        "marks = float(input(\"Enter student's marks: \"))\n",
+        "\n",
+        "print(\"Is the student eligible?\", marks >= 40)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "yfR2gYccdgXV",
+        "outputId": "9b0904b8-7bb6-4887-fd84-5f4b72fcd214"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter student's marks: 50\n",
+            "Is the student eligible? True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 29: LESS THAN OR EQUAL TO\n",
+        "age = int(input(\"Enter the person's age: \"))\n",
+        "\n",
+        "print(\"Is the person 18 or younger?\", age <= 18)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "yAVwAK53d59i",
+        "outputId": "59db8537-8c76-4979-b116-7ca98e11cc96"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the person's age: 17\n",
+            "Is the person 18 or younger? True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 30: COMPARE TWO PRODUCT PRICES\n",
+        "\n",
+        "price1 = float(input(\"Enter price of product 1: \"))\n",
+        "price2 = float(input(\"Enter price of product 2: \"))\n",
+        "\n",
+        "print(\"Product 1 is greater:\", price1 > price2)\n",
+        "print(\"Product 1 is less:\", price1 < price2)\n",
+        "print(\"Prices are equal:\", price1 == price2)\n",
+        "print(\"Prices are not equal:\", price1 != price2)\n",
+        "print(\"Product 1 is greater than or equal:\", price1 >= price2)\n",
+        "print(\"Product 1 is less than or equal:\", price1 <= price2)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "4YyzcmOXeH8f",
+        "outputId": "d5b3c3e2-588b-4558-d132-160f2dd3a3aa"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter price of product 1: 999\n",
+            "Enter price of product 2: 249\n",
+            "Product 1 is greater: True\n",
+            "Product 1 is less: False\n",
+            "Prices are equal: False\n",
+            "Prices are not equal: True\n",
+            "Product 1 is greater than or equal: True\n",
+            "Product 1 is less than or equal: False\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 31: DISPLAY ALL SIX COMPARISON RESULTS\n",
+        "\n",
+        "a = 50\n",
+        "b = 100\n",
+        "\n",
+        "print(\"Greater than:\", a > b)\n",
+        "print(\"Less than:\", a < b)\n",
+        "print(\"Equal to:\", a == b)\n",
+        "print(\"Not equal to:\", a != b)\n",
+        "print(\"Greater than or equal to:\", a >= b)\n",
+        "print(\"Less than or equal to:\", a <= b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "bhEhGkl3egRk",
+        "outputId": "1e6c320d-6e46-44f8-a7a6-758b64967ee4"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Greater than: False\n",
+            "Less than: True\n",
+            "Equal to: False\n",
+            "Not equal to: True\n",
+            "Greater than or equal to: False\n",
+            "Less than or equal to: True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 32: COMPARE TWO MOBILE PHONE LENGTHS\n",
+        "\n",
+        "length1 = float(input(\"Enter length of mobile phone 1: \"))\n",
+        "length2 = float(input(\"Enter length of mobile phone 2: \"))\n",
+        "\n",
+        "print(\"Phone 1 is longer:\", length1 > length2)\n",
+        "print(\"Phone 1 is shorter:\", length1 < length2)\n",
+        "print(\"Both lengths are equal:\", length1 == length2)\n",
+        "print(\"Lengths are not equal:\", length1 != length2)\n",
+        "print(\"Phone 1 is longer or equal:\", length1 >= length2)\n",
+        "print(\"Phone 1 is shorter or equal:\", length1 <= length2)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "gbk4IKFdfZ2U",
+        "outputId": "eb4b3b0a-5859-4984-ad5d-87c555b2f245"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter length of mobile phone 1: 6.1\n",
+            "Enter length of mobile phone 2: 6.5\n",
+            "Phone 1 is longer: False\n",
+            "Phone 1 is shorter: True\n",
+            "Both lengths are equal: False\n",
+            "Lengths are not equal: True\n",
+            "Phone 1 is longer or equal: False\n",
+            "Phone 1 is shorter or equal: True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# SECTION 4: LOGICAL OPERATORS\n",
+        "\n",
+        "# QUESTION 33: AND OPERATOR\n",
+        "a = True\n",
+        "b = False\n",
+        "\n",
+        "print(\"AND result:\", a and b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "tv5sB68Cf4ZI",
+        "outputId": "c199de5d-1249-4fd0-ae0b-a37a8bb4ce17"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "AND result: False\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 34: OR OPERATOR\n",
+        "a = True\n",
+        "b = False\n",
+        "\n",
+        "print(\"OR result:\", a or b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Rx6QJHlmgBZ4",
+        "outputId": "7dc356b0-8380-483a-f4a5-90979410c9af"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "OR result: True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 35: NOT OPERATOR\n",
+        "a = True\n",
+        "\n",
+        "print(\"NOT result:\", not a)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "jUc9XEqBgGXI",
+        "outputId": "3ad260d0-1c50-402a-c011-9de72c338b98"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "NOT result: False\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 36: DIFFERENT COMBINATIONS OF AND AND OR\n",
+        "a = True\n",
+        "b = False\n",
+        "c = True\n",
+        "\n",
+        "print(\"a and b:\", a and b)\n",
+        "print(\"b and c:\", b and c)\n",
+        "print(\"a or b:\", a or b)\n",
+        "print(\"b or c:\", b or c)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "qW3BJNasgQzB",
+        "outputId": "99e8403a-5230-42d1-bba5-41a0a4a87785"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "a and b: False\n",
+            "b and c: False\n",
+            "a or b: True\n",
+            "b or c: True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 37: EVALUATE THE EXPRESSION\n",
+        "result = True and False or True\n",
+        "\n",
+        "print(\"Result:\", result)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "74CfMBikga6m",
+        "outputId": "29590ef1-b2a5-41f0-fc03-3089218b2b57"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Result: True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 38: EVALUATE THE EXPRESSION\n",
+        "result = not (True and False)\n",
+        "\n",
+        "print(\"Result:\", result)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "41-oOBoIgi13",
+        "outputId": "50b89c24-84c0-4da4-bd9f-8859cdfb154d"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Result: True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 39: EVALUATE THE GIVEN EXPRESSIONS\n",
+        "a = 10\n",
+        "b = 20\n",
+        "\n",
+        "print(\"a. Result:\", 10 > 5 and 20 > 15)\n",
+        "print(\"b. Result:\", 10 < 5 or 20 > 15)\n",
+        "print(\"c. Result:\", not (10 == 10))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "iUtYnASng1fg",
+        "outputId": "cb27d87e-9fb5-47d0-fbef-6945308f00e5"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "a. Result: True\n",
+            "b. Result: True\n",
+            "c. Result: False\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "# QUESTION 40: ASSIGNMENT AND CLASS ATTENDANCE\n",
+        "completed_assignment = True\n",
+        "attended_class = False\n",
+        "\n",
+        "print(\"Completed assignment:\", completed_assignment)\n",
+        "print(\"Attended class:\", attended_class)\n",
+        "print(\"Completed assignment AND attended class:\",\n",
+        "      completed_assignment and attended_class)\n",
+        "print(\"Completed assignment OR attended class:\",\n",
+        "      completed_assignment or attended_class)\n",
+        "print(\"Did not complete assignment:\",\n",
+        "      not completed_assignment)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "vyy6u_DLhIVs",
+        "outputId": "9ea2c170-2948-4203-ae8e-db9e8812135c"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Completed assignment: True\n",
+            "Attended class: False\n",
+            "Completed assignment AND attended class: False\n",
+            "Completed assignment OR attended class: True\n",
+            "Did not complete assignment: False\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# SECTION 5: MEMBERSHIP OPERATORS\n",
+        "\n",
+        "# QUESTION 41: CHECK STUDENT NAME\n",
+        "students = [\"Anu\", \"Rahul\", \"Meera\", \"Arun\", \"Sara\"]\n",
+        "\n",
+        "print(\"Is Rahul present?\", \"Rahul\" in students)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "VG2FoUKPh0PA",
+        "outputId": "70eab651-868d-4fa5-d3ea-77ecd0ef1c81"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Is Rahul present? True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 42: CHECK FRUIT ABSENCE\n",
+        "fruits = [\"Apple\", \"Banana\", \"Orange\", \"Grapes\", \"Papaya\"]\n",
+        "\n",
+        "print(\"Is Mango absent?\", \"Mango\" not in fruits)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "-2H7t7YziAMf",
+        "outputId": "8598d94d-73f5-45ad-86b4-ce28999ec1c3"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Is Mango absent? True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 43: CHECK WORD IN A STRING\n",
+        "text = \"Python Programming\"\n",
+        "\n",
+        "print(\"Is Python present?\", \"Python\" in text)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Qh22gzZPiJUT",
+        "outputId": "2ac99945-5f52-4a58-f1b3-60e7b51f5b20"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Is Python present? True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 44: CHECK PROGRAMMING LANGUAGES\n",
+        "languages = [\"Python\", \"Java\", \"C\", \"C++\", \"JavaScript\"]\n",
+        "\n",
+        "print(\"Is Java present?\", \"Java\" in languages)\n",
+        "print(\"Is C++ present?\", \"C++\" in languages)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Z4ukAaHDiQgw",
+        "outputId": "91a411a0-5e2a-46f9-c353-076852f0c9c5"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Is Java present? True\n",
+            "Is C++ present? True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 45: CHECK NUMBERS IN A LIST\n",
+        "numbers = [10, 20, 30, 40, 60]\n",
+        "\n",
+        "print(\"Is 25 present?\", 25 in numbers)\n",
+        "print(\"Is 50 absent?\", 50 not in numbers)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "8FkBImlMiZhq",
+        "outputId": "b0611041-8168-4c6e-b111-17d26af6ffab"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Is 25 present? False\n",
+            "Is 50 absent? True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# SECTION 6: IDENTITY OPERATORS\n",
+        "\n",
+        "# QUESTION 46: COMPARE TWO INTEGER OBJECTS\n",
+        "a = int(\"1000\")\n",
+        "b = int(\"1000\")\n",
+        "\n",
+        "print(\"Are both objects identical?\", a is b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "QaqloQikilva",
+        "outputId": "9553a708-77e2-4254-fbfe-59cf3c2cae5c"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Are both objects identical? False\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 47: COMPARE TWO DIFFERENT LISTS\n",
+        "list1 = [10, 20, 30]\n",
+        "list2 = [10, 20, 30]\n",
+        "\n",
+        "print(\"Are the values equal?\", list1 == list2)\n",
+        "print(\"Are the objects identical?\", list1 is list2)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "AARxVT7HjBbW",
+        "outputId": "7a266b4f-5314-40fc-9698-20a98c04a4a1"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Are the values equal? True\n",
+            "Are the objects identical? False\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 48: CHECK TWO VARIABLES REFERENCING SAME LIST\n",
+        "list1 = [1, 2, 3, 4, 5]\n",
+        "list2 = list1\n",
+        "\n",
+        "print(\"Are both variables identical?\", list1 is list2)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "EV45JIgMjO2_",
+        "outputId": "6ec02cf4-23a8-4d6f-f48c-ba33fdf83bed"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Are both variables identical? True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 49: COMPARE TWO STRINGS\n",
+        "string1 = \"\".join([\"Python\", \" Programming\"])\n",
+        "string2 = \"\".join([\"Python\", \" Programming\"])\n",
+        "\n",
+        "print(\"Are the string values equal?\", string1 == string2)\n",
+        "print(\"Are the string objects identical?\", string1 is string2)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "aycI93tYjsID",
+        "outputId": "9bcd873c-eb7e-4548-fc66-5fbc1870e65b"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Are the string values equal? True\n",
+            "Are the string objects identical? False\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# QUESTION 50: COMPARE TWO DIFFERENT LIST OBJECTS\n",
+        "list1 = [5, 10, 15]\n",
+        "list2 = [5, 10, 15]\n",
+        "\n",
+        "print(\"Are both objects identical?\", list1 is list2)\n",
+        "print(\"Are both objects different?\", list1 is not list2)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "jKIj3wc8kN63",
+        "outputId": "9f49ae66-9be2-4742-f400-e3e3eefa511f"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Are both objects identical? False\n",
+            "Are both objects different? True\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
